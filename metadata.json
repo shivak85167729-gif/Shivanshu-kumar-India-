@@ -1,0 +1,6 @@
+{
+  "name": "Indian AI Organisation",
+  "description": "Indian AI Organisation (IAIO): Bilingual Hindi and English educational AI assistant for Class 1 to Class 12 and UP Board students, created by SHIVANSHU.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
