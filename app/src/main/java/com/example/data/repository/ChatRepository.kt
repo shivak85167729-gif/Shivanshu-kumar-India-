@@ -5,7 +5,6 @@ import com.example.data.local.ChatDao
 import com.example.data.local.ChatMessageEntity
 import com.example.data.local.ChatSessionEntity
 import com.example.data.model.StudentProfile
-import com.google.firebase.ai.type.GenerateContentResponse
 import kotlinx.coroutines.flow.Flow
 import java.util.UUID
 
@@ -100,7 +99,7 @@ class ChatRepository(
         profile: StudentProfile,
         historyBeforePrompt: List<ChatMessageEntity>,
         prompt: String
-    ): Flow<GenerateContentResponse> {
+    ): Flow<String> {
         return aiRepository.streamChatReply(
             profile = profile,
             historyMessages = historyBeforePrompt,
